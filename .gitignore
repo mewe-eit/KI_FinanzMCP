@@ -1,0 +1,7 @@
+.venv/
+finanz.db
+config.yaml
+tokens.json
+__pycache__/
+*.pyc
+*.log
